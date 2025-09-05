@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|c:\\users\\fic\\curso de csharp\\sistemagerenciamentoestoque\\sistemagerenciamentoestoque\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|solutionrelative:sistemagerenciamentoestoque\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|c:\\users\\fic\\curso de csharp\\sistemagerenciamentoestoque\\sistemagerenciamentoestoque\\sistemaestoque\\gerenciadorestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|solutionrelative:sistemagerenciamentoestoque\\sistemaestoque\\gerenciadorestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|c:\\users\\fic\\curso de csharp\\sistemagerenciamentoestoque\\sistemagerenciamentoestoque\\sistemaestoque\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|solutionrelative:sistemagerenciamentoestoque\\sistemaestoque\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|c:\\users\\fic\\curso de csharp\\sistemagerenciamentoestoque\\sistemagerenciamentoestoque\\sistemaestoque\\produtovestuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|solutionrelative:sistemagerenciamentoestoque\\sistemaestoque\\produtovestuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|c:\\users\\fic\\curso de csharp\\sistemagerenciamentoestoque\\sistemagerenciamentoestoque\\sistemaestoque\\produtoeletronico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C6993DC-E25F-4DD7-BED6-E15663573B75}|SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque.csproj|solutionrelative:sistemagerenciamentoestoque\\sistemaestoque\\produtoeletronico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 22,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GerenciadorEstoque.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\SistemaEstoque\\GerenciadorEstoque.cs",
+              "RelativeDocumentMoniker": "SistemaGerenciamentoEstoque\\SistemaEstoque\\GerenciadorEstoque.cs",
+              "ToolTip": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\SistemaEstoque\\GerenciadorEstoque.cs",
+              "RelativeToolTip": "SistemaGerenciamentoEstoque\\SistemaEstoque\\GerenciadorEstoque.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAQwB8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:32:16.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProdutoVestuario.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\SistemaEstoque\\ProdutoVestuario.cs",
+              "RelativeDocumentMoniker": "SistemaGerenciamentoEstoque\\SistemaEstoque\\ProdutoVestuario.cs",
+              "ToolTip": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\SistemaEstoque\\ProdutoVestuario.cs",
+              "RelativeToolTip": "SistemaGerenciamentoEstoque\\SistemaEstoque\\ProdutoVestuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:22:48.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdutoEletronico.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\SistemaEstoque\\ProdutoEletronico.cs",
+              "RelativeDocumentMoniker": "SistemaGerenciamentoEstoque\\SistemaEstoque\\ProdutoEletronico.cs",
+              "ToolTip": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\SistemaEstoque\\ProdutoEletronico.cs",
+              "RelativeToolTip": "SistemaGerenciamentoEstoque\\SistemaEstoque\\ProdutoEletronico.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:17:08.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\SistemaEstoque\\Produto.cs",
+              "RelativeDocumentMoniker": "SistemaGerenciamentoEstoque\\SistemaEstoque\\Produto.cs",
+              "ToolTip": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\SistemaEstoque\\Produto.cs",
+              "RelativeToolTip": "SistemaGerenciamentoEstoque\\SistemaEstoque\\Produto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwCcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:10:54.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaGerenciamentoEstoque\\Program.cs",
+              "ToolTip": "C:\\Users\\fic\\Curso de CSharp\\SistemaGerenciamentoEstoque\\SistemaGerenciamentoEstoque\\Program.cs",
+              "RelativeToolTip": "SistemaGerenciamentoEstoque\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:03:36.035Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\bin\Debug\net8.0\SistemaGerenciamentoEstoque.exe
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\bin\Debug\net8.0\SistemaGerenciamentoEstoque.deps.json
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\bin\Debug\net8.0\SistemaGerenciamentoEstoque.runtimeconfig.json
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\bin\Debug\net8.0\SistemaGerenciamentoEstoque.dll
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\bin\Debug\net8.0\SistemaGerenciamentoEstoque.pdb
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\SistemaGerenciamentoEstoque.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\SistemaGerenciamentoEstoque.AssemblyInfoInputs.cache
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\SistemaGerenciamentoEstoque.AssemblyInfo.cs
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\SistemaGerenciamentoEstoque.csproj.CoreCompileInputs.cache
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\SistemaGerenciamentoEstoque.sourcelink.json
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\SistemaGerenciamentoEstoque.dll
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\refint\SistemaGerenciamentoEstoque.dll
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\SistemaGerenciamentoEstoque.pdb
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\SistemaGerenciamentoEstoque.genruntimeconfig.cache
+C:\Users\fic\Curso de CSharp\SistemaGerenciamentoEstoque\SistemaGerenciamentoEstoque\obj\Debug\net8.0\ref\SistemaGerenciamentoEstoque.dll
